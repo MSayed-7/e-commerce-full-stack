@@ -1,0 +1,19 @@
+.admin-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+.table thead th {
+  border-top: none;
+  padding: 15px;
+  font-weight: 600;
+}
+.table tbody td {
+  padding: 15px;
+}
+.btn-group .active {
+  color: white !important;
+}
+.badge {
+  font-size: 0.85rem;
+  padding: 0.5em 1em;
+}

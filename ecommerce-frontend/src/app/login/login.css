@@ -1,0 +1,152 @@
+/* --- Auth Pages Professional Styles --- */
+
+/* 1. الحاوية الرئيسية لجعل الصفحة في منتصف الشاشة تماماً */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fcfcfc;
+  background-image:
+    radial-gradient(#e5e5f7 0.5px, transparent 0.5px), radial-gradient(#e5e5f7 0.5px, #fcfcfc 0.5px);
+  background-size: 20px 20px;
+  background-position:
+    0 0,
+    10px 10px;
+  padding: 2rem;
+}
+
+/* 2. الكارت الرئيسي - تصميم نظيف بدون حواف دائرية (Luxury Style) */
+.auth-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 3.5rem 2.5rem;
+  border: 1px solid #eee;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.03);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+/* 3. العناوين - استخدام تباعد الحروف */
+.auth-header h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 2.5rem;
+}
+
+/* 4. الحقول (Inputs) - ستايل الـ Floating Labels المعدل */
+.form-floating > .form-control {
+  border: none;
+  border-bottom: 1px solid #ddd;
+  border-radius: 0;
+  padding-left: 0;
+  padding-right: 0;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.form-floating > .form-control:focus {
+  box-shadow: none;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.form-floating > label {
+  padding-left: 0;
+  color: #aaa;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+/* 5. الأزرار - زر أسود ملكي */
+.btn-auth-primary {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 0;
+  padding: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.4s ease;
+  margin-top: 1rem;
+}
+
+.btn-auth-primary:hover {
+  background: #c5a059; /* ذهبي عند التمرير */
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(197, 160, 89, 0.2);
+}
+
+.btn-auth-primary:disabled {
+  background: #ccc;
+  transform: none;
+}
+
+/* 6. الروابط التحتية */
+.auth-footer-text {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.auth-link {
+  color: #1a1a1a;
+  font-weight: 700;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.auth-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: 0;
+  left: 0;
+  background-color: #c5a059;
+  transition: width 0.3s ease;
+}
+
+.auth-link:hover::after {
+  width: 100%;
+}
+
+/* 7. Checkbox Custom Style */
+.form-check-input:checked {
+  background-color: #1a1a1a;
+  border-color: #1a1a1a;
+}
+
+/* 8. تباعد العناصر */
+.mb-4-custom {
+  margin-bottom: 1.5rem !important;
+}
+
+/* أنيميشن بسيط لظهور الكارت */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-card {
+  animation: fadeIn 0.6s ease-out;
+}

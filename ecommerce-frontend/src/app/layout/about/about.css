@@ -1,0 +1,35 @@
+.about-hero {
+  height: 40vh;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eee;
+}
+
+.tracking-widest {
+  letter-spacing: 0.2rem;
+}
+
+.leading-relaxed {
+  line-height: 1.8;
+}
+
+.about-img-wrapper {
+  padding: 20px;
+}
+
+.experience-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  min-width: 120px;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  content: '|';
+  color: #ccc;
+}
+
+h2 {
+  letter-spacing: -0.5px;
+}

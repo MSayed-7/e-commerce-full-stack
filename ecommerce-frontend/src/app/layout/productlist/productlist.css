@@ -1,0 +1,103 @@
+/* الحاوية الرئيسية */
+.shop-container {
+  background: #ffffff;
+  padding-top: 40px;
+  width: 65%;
+}
+
+/* شريط الفلاتر "العائم" */
+.filter-bar {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid #f1f1f1;
+  border-radius: 20px;
+  padding: 20px;
+  position: sticky;
+  top: 20px;
+  z-index: 100;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+}
+
+/* كارت المنتج "Clean & Minimal" */
+.product-item {
+  border: none;
+  background: transparent;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.img-wrapper {
+  position: relative;
+  border-radius: 25px;
+  overflow: hidden;
+  background: #f8f8f8;
+  aspect-ratio: 1 / 1.2; /* توحيد أحجام الصور تلقائياً */
+}
+
+.img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+/* ظهور زر "Quick View" عند الحوم بالماوس */
+.quick-add {
+  position: absolute;
+  bottom: -50px;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 12px;
+  text-align: center;
+  transition: bottom 0.3s ease;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.product-item:hover .quick-add {
+  bottom: 0;
+}
+
+.product-item:hover img {
+  transform: scale(1.1);
+}
+
+/* تفاصيل المنتج تحت الصورة */
+.item-info {
+  padding: 15px 5px;
+}
+
+.item-category {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #999;
+  letter-spacing: 1.5px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.item-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+  text-decoration: none;
+  display: block;
+}
+
+.item-price {
+  font-weight: 700;
+  color: #000;
+  font-family: 'Inter', sans-serif;
+}
+
+/* بادج الحالة "Minimalist Dots" */
+.stock-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}

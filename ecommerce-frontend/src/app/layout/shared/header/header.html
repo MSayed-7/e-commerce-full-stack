@@ -1,0 +1,60 @@
+<header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom container">
+  <a
+    routerLink="/home"
+    class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-dark text-decoration-none"
+  >
+    <span class="fs-4 fw-bold text-primary">AROURA</span>
+  </a>
+
+  <ul class="nav nav-pills align-items-center">
+    <li class="nav-item">
+      <a routerLink="home" routerLinkActive="active" class="nav-link">Home</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="productlist" routerLinkActive="active" class="nav-link">Products</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/about-us" routerLinkActive="active" class="nav-link">About Us</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/contact-us" routerLinkActive="active" class="nav-link">Contact Us</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/review" routerLinkActive="active" class="nav-link">Reviews</a>
+    </li>
+
+    <li class="nav-item me-3">
+      <a routerLink="/cart" routerLinkActive="active" class="nav-link position-relative">
+        <i class="bi bi-cart3 fs-5"></i>
+        @if (cartCount > 0) {
+          <span
+            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+            style="font-size: 0.7rem"
+          >
+            {{ cartCount }}
+          </span>
+        }
+      </a>
+    </li>
+
+    @if (userData) {
+      <li class="nav-item d-flex align-items-center">
+        <span class="me-2 text-muted"
+          >Welcome, <strong>{{ userData.name }}</strong></span
+        >
+        <a routerLink="account" routerLinkActive="active" class="nav-link">Account</a>
+      </li>
+
+      <li class="nav-item ms-2">
+        <button class="btn btn-outline-danger btn-sm" (click)="logout()">Logout</button>
+      </li>
+    } @else {
+      <li class="nav-item">
+        <a routerLink="/login" routerLinkActive="active" class="nav-link">Login</a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/register" routerLinkActive="active" class="nav-link">Register</a>
+      </li>
+    }
+  </ul>
+</header>

@@ -1,0 +1,70 @@
+footer {
+  background: #dee8ff;
+  color: #ffffff;
+  padding: 30px 40px;
+  border-top: 1px solid #1e293b;
+  margin-top: auto;
+}
+
+/* النص */
+footer p {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  color: #94a3b8;
+}
+
+/* اللينكات */
+footer .nav-link {
+  color: #cbd5f5;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+footer .nav-link:hover {
+  color: #38bdf8;
+}
+
+/* underline animation */
+footer .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -3px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+footer .nav-link:hover::after {
+  width: 100%;
+}
+
+/* اللوجو */
+footer svg {
+  fill: #38bdf8;
+  transition: transform 0.3s ease;
+}
+
+footer a:hover svg {
+  transform: scale(1.1);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .nav {
+    justify-content: center !important;
+    margin-top: 15px;
+  }
+
+  footer p {
+    margin-bottom: 10px;
+  }
+}

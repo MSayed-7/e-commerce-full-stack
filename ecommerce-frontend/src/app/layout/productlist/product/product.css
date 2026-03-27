@@ -1,0 +1,73 @@
+.product-details-container {
+  background: #fff;
+  border-radius: 24px;
+  border: 1px solid #f0f0f0;
+}
+
+/* ستايل الصورة الكبيرة */
+.main-image-wrapper {
+  background-color: #f9f9f9;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.main-product-img {
+  max-height: 500px;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.main-product-img:hover {
+  transform: scale(1.05);
+}
+
+/* ستايل السعر */
+.price-box {
+  background: #e7f1ff;
+  padding: 10px 20px;
+  border-radius: 12px;
+}
+
+.price-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0d6efd;
+}
+
+.currency {
+  font-weight: 600;
+  color: #0d6efd;
+  margin-right: 5px;
+}
+
+/* الأزرار */
+.buy-now-btn {
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.2);
+}
+
+.buy-now-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+}
+
+.buy-now-btn:disabled {
+  filter: grayscale(1);
+  cursor: not-allowed;
+}
+
+.breadcrumb-item a {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.breadcrumb-item.active {
+  color: #0d6efd;
+  font-weight: 600;
+}

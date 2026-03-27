@@ -1,0 +1,111 @@
+<section class="contact-section">
+  <div class="container-fluid p-0">
+    <div class="row g-0">
+      <div class="col-lg-5 bg-dark text-white p-5 d-flex align-items-center">
+        <div class="contact-info-wrapper w-100 p-md-4">
+          <h6 class="text-gold tracking-widest text-uppercase mb-4">تواصل مباشر</h6>
+          <h2 class="display-5 fw-bold mb-5">
+            نحن هنا للإجابة على <span class="text-gold">استفساراتك</span>
+          </h2>
+
+          <div class="info-item d-flex mb-4">
+            <div class="icon-box me-4">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">العنوان</h5>
+              <p class="text-muted">شارع التسعين، التجمع الخامس، القاهرة، مصر</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex mb-4">
+            <div class="icon-box me-4">
+              <i class="bi bi-envelope-open"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">البريد الإلكتروني</h5>
+              <p class="text-muted">info@nystore.com</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex mb-5">
+            <div class="icon-box me-4">
+              <i class="bi bi-telephone"></i>
+            </div>
+            <div>
+              <h5 class="fw-bold mb-1">الهاتف</h5>
+              <p class="text-muted">+20 123 456 7890</p>
+            </div>
+          </div>
+
+          <div class="social-links d-flex gap-3">
+            <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 bg-white p-5">
+        <div class="form-wrapper mx-auto p-md-4" style="max-width: 600px">
+          <h3 class="fw-bold mb-4">أرسل لنا رسالة</h3>
+          <p class="text-muted mb-5">
+            سواء كان لديك سؤال حول منتج أو ترغب في تقديم اقتراح، يسعدنا دائماً سماع صوتك.
+          </p>
+
+          <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-floating mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="الاسم الكامل"
+                    required
+                  />
+                  <label for="name">الاسم الكامل</label>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-floating mb-3">
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="البريد الإلكتروني"
+                    required
+                  />
+                  <label for="email">البريد الإلكتروني</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating mb-3">
+                  <input type="text" class="form-control" id="subject" placeholder="الموضوع" />
+                  <label for="subject">الموضوع</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating mb-4">
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    placeholder="رسالتك"
+                    style="height: 150px"
+                    required
+                  ></textarea>
+                  <label for="message">رسالتك</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dark btn-lg w-100 py-3 fw-bold rounded-0">
+                  إرسال الرسالة
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

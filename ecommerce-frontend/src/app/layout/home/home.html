@@ -1,0 +1,223 @@
+<!-- <section class="hero-luxury">
+  <div class="hero-overlay">
+    <div class="container text-center text-white">
+      <h5 class="text-uppercase tracking-widest mb-3">New Arrival 2026</h5>
+      <h1 class="display-1 fw-bold mb-4">Elevate Your Style</h1>
+      <p class="lead mb-5">اكتشف تشكيلتنا الحصرية التي تجمع بين الأناقة العصرية والجودة الفائقة.</p>
+      <div class="d-flex justify-content-center gap-3 hero-btns">
+        <a routerLink="/productlist" class="btn btn-luxury-primary px-5 py-3">تسوق الآن</a>
+        <a routerLink="/about-us" class="btn btn-outline-light px-5 py-3">تعرف علينا</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-white Categories-section">
+  <div class="container">
+    <div class="section-title text-center mb-5">
+      <h2 class="fw-bold">أقسامنا المختارة</h2>
+      <div class="line mx-auto"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5 col-lg-4">
+        <div class="category-card position-relative overflow-hidden rounded shadow-sm">
+          <img src="images/cat-mens.jpg" class="img-fluid" alt="Men's Collection" />
+          <div class="category-overlay">
+            <h4>رجالي</h4>
+            <a routerLink="/productlist" class="stretched-link text-white text-decoration-none"
+              >اكتشف المزيد</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-5 col-lg-4">
+        <div class="category-card position-relative overflow-hidden rounded shadow-sm">
+          <img src="images/cat-womens.jpg" class="img-fluid" alt="Women's Collection" />
+          <div class="category-overlay">
+            <h4>حريمي</h4>
+            <a routerLink="/productlist" class="stretched-link text-white text-decoration-none"
+              >اكتشف المزيد</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5 bg-light arrival-section">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-5 arrival-header">
+      <div>
+        <h2 class="fw-bold mb-0">وصل حديثاً</h2>
+        <p class="text-muted mb-0">أحدث المنتجات التي تمت إضافتها هذا الأسبوع</p>
+      </div>
+      <a routerLink="/productlist" class="btn btn-link text-dark fw-bold text-decoration-none p-0">
+        عرض الكل <i class="bi bi-arrow-left"></i>
+      </a>
+    </div>
+
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 justify-content-center">
+      @for (product of products.slice(0, 4); track product._id) {
+        <div class="col">
+          <div
+            class="card h-100 border-0 shadow-sm product-hover-card"
+            [routerLink]="['/productdetails', product.slug]"
+          >
+            <div
+              [routerLink]="['/product', product.slug]"
+              class="position-relative overflow-hidden"
+            >
+              <img [src]="product.image_url" class="card-img-top" [alt]="product.name" />
+
+              @if (product.stock_quantity > 0) {
+                <span class="badge bg-dark position-absolute top-0 start-0 m-2">New</span>
+              } @else {
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2"
+                  >Out of Stock</span
+                >
+              }
+
+              <div class="product-actions">
+
+              </div>
+            </div>
+            <div class="card-body text-center p-3">
+              <h6 class="card-title text-truncate mb-1">{{ product.name }}</h6>
+              <p class="text-dark fw-bold mb-0">{{ product.price | currency: 'EGP ' }}</p>
+            </div>
+          </div>
+        </div>
+      } @empty {
+        <div class="col-12 text-center py-5">
+          <p class="text-muted">جاري تحميل المنتجات...</p>
+        </div>
+      }
+    </div>
+  </div>
+</section> -->
+
+<section
+  class="hero-luxury"
+  [style.backgroundImage]="
+    homeData?.hero?.backgroundImage
+      ? 'url(http://localhost:5000/' + homeData.hero.backgroundImage + ')'
+      : 'url(images/hero-bg.jpg)'
+  "
+>
+  <div class="hero-overlay">
+    <div class="container text-center text-white">
+      <h5 class="text-uppercase tracking-widest mb-3 animate__animated animate__fadeInDown">
+        {{ homeData?.hero?.topTitle || 'New Arrival 2026' }}
+      </h5>
+
+      <h1 class="display-1 fw-bold mb-4 animate__animated animate__zoomIn">
+        {{ homeData?.hero?.mainTitle || 'Elevate Your Style' }}
+      </h1>
+
+      <p class="lead mb-5 px-md-5">
+        {{
+          homeData?.hero?.description ||
+            'اكتشف تشكيلتنا الحصرية التي تجمع بين الأناقة العصرية والجودة الفائقة.'
+        }}
+      </p>
+
+      <div class="d-flex justify-content-center gap-3 hero-btns">
+        <a
+          [routerLink]="homeData?.hero?.primaryBtnLink || '/productlist'"
+          class="btn btn-luxury-primary px-5 py-3"
+        >
+          {{ homeData?.hero?.primaryBtnText || 'تسوق الآن' }}
+        </a>
+        <a
+          [routerLink]="homeData?.hero?.outlineBtnLink || '/about-us'"
+          class="btn btn-outline-light px-5 py-3"
+        >
+          {{ homeData?.hero?.outlineBtnText || 'تعرف علينا' }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-white Categories-section">
+  <div class="container">
+    <div class="section-title text-center mb-5">
+      <h2 class="fw-bold">{{ homeData?.categoriesSection?.title || 'أقسامنا المختارة' }}</h2>
+      <div class="line mx-auto"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      @for (item of homeData?.categoriesSection?.items; track $index) {
+        <div class="col-md-5 col-lg-4">
+          <div class="category-card position-relative overflow-hidden rounded shadow-sm">
+            <img
+              [src]="
+                item.imageUrl
+                  ? 'http://localhost:5000/' + item.imageUrl
+                  : 'images/placeholder-cat.jpg'
+              "
+              class="img-fluid w-100"
+              [alt]="item.name"
+            />
+            <div class="category-overlay">
+              <h4>{{ item.name }}</h4>
+              <a
+                [routerLink]="item.link || '/productlist'"
+                class="stretched-link text-white text-decoration-none"
+              >
+                اكتشف المزيد
+              </a>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="py-5 bg-light arrival-section">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end mb-5 arrival-header">
+      <div>
+        <h2 class="fw-bold mb-0">وصل حديثاً</h2>
+        <p class="text-muted mb-0">أحدث المنتجات التي تمت إضافتها هذا الأسبوع</p>
+      </div>
+      <a routerLink="/productlist" class="btn btn-link text-dark fw-bold text-decoration-none p-0">
+        عرض الكل <i class="bi bi-arrow-left"></i>
+      </a>
+    </div>
+
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4 justify-content-center">
+      @for (product of products.slice(0, 4); track product._id) {
+        <div class="col">
+          <div
+            class="card h-100 border-0 shadow-sm product-hover-card"
+            [routerLink]="['/productdetails', product.slug]"
+          >
+            <div class="position-relative overflow-hidden">
+              <img [src]="product.image_url" class="card-img-top" [alt]="product.name" />
+
+              @if (product.stock_quantity > 0) {
+                <span class="badge bg-dark position-absolute top-0 start-0 m-2">New</span>
+              } @else {
+                <span class="badge bg-danger position-absolute top-0 start-0 m-2"
+                  >Out of Stock</span
+                >
+              }
+            </div>
+            <div class="card-body text-center p-3">
+              <h6 class="card-title text-truncate mb-1">{{ product.name }}</h6>
+              <p class="text-dark fw-bold mb-0">{{ product.price | currency: 'EGP ' }}</p>
+            </div>
+          </div>
+        </div>
+      } @empty {
+        <div class="col-12 text-center py-5">
+          <p class="text-muted">جاري تحميل المنتجات...</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

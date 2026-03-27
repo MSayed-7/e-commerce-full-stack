@@ -1,0 +1,337 @@
+2026-03-06 17:31:05 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-06 17:31:05 [info]: Server running in undefined mode on port 5000
+2026-03-06 17:32:44 [info]: SIGINT received. Shutting down gracefully...
+2026-03-06 17:32:51 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-06 17:32:51 [info]: Server running in undefined mode on port 5000
+2026-03-06 17:35:25 [info]: SIGINT received. Shutting down gracefully...
+2026-03-06 17:35:31 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-06 17:35:31 [info]: Server running in undefined mode on port 5000
+2026-03-06 17:36:53 [info]: SIGINT received. Shutting down gracefully...
+2026-03-06 17:36:59 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-06 17:36:59 [info]: Server running in development mode on port 5000
+2026-03-07 10:02:39 [info]: SIGINT received. Shutting down gracefully...
+2026-03-07 10:05:00 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-07 10:05:00 [info]: Server running in development mode on port 5000
+2026-03-07 11:53:26 [info]: SIGINT received. Shutting down gracefully...
+2026-03-07 12:04:02 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-07 12:04:02 [info]: Server running in development mode on port 5000
+2026-03-07 12:41:51 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-07 12:41:51 [info]: Server running in development mode on port 5000
+2026-03-07 13:05:57 [info]: SIGINT received. Shutting down gracefully...
+2026-03-07 13:06:07 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-07 13:06:07 [info]: Server running in development mode on port 5000
+2026-03-11 13:03:26 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-11 13:03:26 [info]: Server running in development mode on port 5000
+2026-03-11 13:36:10 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 09:38:21 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 09:38:21 [info]: Server running in development mode on port 5000
+2026-03-12 10:44:24 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 10:48:14 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 10:48:14 [info]: Server running in development mode on port 5000
+2026-03-12 10:50:09 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 10:50:15 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 10:50:15 [info]: Server running in development mode on port 5000
+2026-03-12 11:28:15 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 11:28:30 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 11:28:30 [info]: Server running in development mode on port 5000
+2026-03-12 11:34:14 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 11:34:20 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 11:34:20 [info]: Server running in development mode on port 5000
+2026-03-12 13:37:23 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 13:37:23 [info]: Server running in development mode on port 5000
+2026-03-12 14:53:13 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 14:53:26 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 14:53:26 [info]: Server running in development mode on port 5000
+2026-03-12 16:10:19 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 16:11:15 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 16:11:15 [info]: Server running in development mode on port 5000
+2026-03-12 16:45:17 [info]: SIGINT received. Shutting down gracefully...
+2026-03-12 16:45:23 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-12 16:45:23 [info]: Server running in development mode on port 5000
+2026-03-13 10:08:40 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 10:08:40 [info]: Server running in development mode on port 5000
+2026-03-13 14:13:09 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 14:13:09 [info]: Server running in development mode on port 5000
+2026-03-13 16:16:27 [info]: SIGINT received. Shutting down gracefully...
+2026-03-13 16:22:41 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 16:22:41 [info]: Server running in development mode on port 5000
+2026-03-13 16:44:59 [info]: SIGINT received. Shutting down gracefully...
+2026-03-13 16:45:10 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 16:45:10 [info]: Server running in development mode on port 5000
+2026-03-13 16:59:17 [info]: SIGINT received. Shutting down gracefully...
+2026-03-13 16:59:24 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 16:59:24 [info]: Server running in development mode on port 5000
+2026-03-13 17:06:29 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:06:30 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:06:30 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:06:31 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:06:31 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:06:31 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:09:09 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:42:32 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:42:34 [error]: [POST] /api/cart/items — ReferenceError: query is not defined
+    at addToCart (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\cart.controller.js:69:37)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-13 17:51:38 [info]: SIGINT received. Shutting down gracefully...
+2026-03-13 17:51:45 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 17:51:45 [info]: Server running in development mode on port 5000
+2026-03-13 19:58:28 [info]: SIGINT received. Shutting down gracefully...
+2026-03-13 19:58:37 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-13 19:58:37 [info]: Server running in development mode on port 5000
+2026-03-14 09:21:14 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-14 09:21:14 [info]: Server running in development mode on port 5000
+2026-03-14 11:24:08 [info]: SIGINT received. Shutting down gracefully...
+2026-03-14 11:24:39 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-14 11:24:39 [info]: Server running in development mode on port 5000
+2026-03-14 16:39:32 [info]: SIGINT received. Shutting down gracefully...
+2026-03-14 17:11:45 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-14 17:11:45 [info]: Server running in development mode on port 5000
+2026-03-15 09:22:20 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-15 09:22:20 [info]: Server running in development mode on port 5000
+2026-03-15 09:53:06 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 09:53:18 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 11:28:57 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 11:35:10 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 11:35:21 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 11:35:39 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 12:46:46 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-15 12:46:46 [info]: Server running in development mode on port 5000
+2026-03-15 13:09:16 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:16:29 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:19:13 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:19:39 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:20:30 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:31:42 [error]: [POST] /api/orders — ReferenceError: phone is not defined
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:100:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-15 13:32:57 [info]: SIGINT received. Shutting down gracefully...
+2026-03-15 13:33:12 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-15 13:33:12 [info]: Server running in development mode on port 5000
+2026-03-15 16:44:34 [info]: SIGINT received. Shutting down gracefully...
+2026-03-15 16:44:42 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-15 16:44:42 [info]: Server running in development mode on port 5000
+2026-03-16 09:09:25 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-16 09:09:25 [info]: Server running in development mode on port 5000
+2026-03-16 10:26:04 [info]: SIGINT received. Shutting down gracefully...
+2026-03-16 10:26:11 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-16 10:26:11 [info]: Server running in development mode on port 5000
+2026-03-16 12:23:42 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-16 12:23:42 [info]: Server running in development mode on port 5000
+2026-03-23 17:19:36 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-23 17:19:36 [info]: Server running in development mode on port 5000
+2026-03-23 19:32:26 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:38:07 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-23 19:38:07 [info]: Server running in development mode on port 5000
+2026-03-23 19:46:37 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:47:57 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-23 19:47:57 [info]: Server running in development mode on port 5000
+2026-03-23 19:48:24 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:54:21 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-23 19:54:22 [info]: Server running in development mode on port 5000
+2026-03-23 19:55:06 [error]: [POST] /api/orders — TypeError: notifyNewOrder is not a function
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:113:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:55:41 [error]: [POST] /api/orders — TypeError: notifyNewOrder is not a function
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:113:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:58:28 [info]: SIGINT received. Shutting down gracefully...
+2026-03-23 19:58:36 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-23 19:58:36 [info]: Server running in development mode on port 5000
+2026-03-25 10:01:15 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 10:01:15 [info]: Server running in development mode on port 5000
+2026-03-25 11:34:08 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 11:34:20 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 11:34:20 [info]: Server running in development mode on port 5000
+2026-03-25 11:39:31 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 11:39:37 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 11:39:37 [info]: Server running in development mode on port 5000
+2026-03-25 12:00:07 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 12:00:13 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 12:00:13 [info]: Server running in development mode on port 5000
+2026-03-25 12:00:32 [error]: [PATCH] /api/orders/69c1a234c01e48089444ad3d/items/69ac0a71cfca7c02f4d0822f — TypeError: Cannot read properties of null (reading 'status')
+    at updateOrderItemQuantity (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:386:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:00:37 [error]: [PATCH] /api/orders/69c1a234c01e48089444ad3d/items/69ac0a71cfca7c02f4d0822f — TypeError: Cannot read properties of null (reading 'status')
+    at updateOrderItemQuantity (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:386:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:00:59 [error]: [PATCH] /api/orders/69c1a234c01e48089444ad3d/items/69ac0a71cfca7c02f4d0822f — TypeError: Cannot read properties of null (reading 'status')
+    at updateOrderItemQuantity (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:386:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:02:58 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 12:03:04 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 12:03:04 [info]: Server running in development mode on port 5000
+2026-03-25 12:03:11 [error]: [PATCH] /api/orders/69c1a234c01e48089444ad3d/items/69ac0a71cfca7c02f4d0822f — TypeError: Cannot read properties of null (reading 'status')
+    at updateOrderItemQuantity (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:386:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:05:49 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 12:06:56 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 12:06:56 [info]: Server running in development mode on port 5000
+2026-03-25 12:22:21 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 12:22:28 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 12:22:28 [info]: Server running in development mode on port 5000
+2026-03-25 12:24:24 [error]: [DELETE] /api/orders/69c3b7d263023653f7a9527a/items/69b6fadbfa059161fbba8a88 — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:24:41 [error]: [DELETE] /api/orders/69c3b7d263023653f7a9527a/items/69b6fadbfa059161fbba8a88 — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:26:21 [error]: [DELETE] /api/orders/69c3b7d263023653f7a9527a/items/69b6fadbfa059161fbba8a88 — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:26:38 [error]: [DELETE] /api/orders/69c3b85b63023653f7a952f0/items/69ac0a80cfca7c02f4d0823f — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:28:20 [error]: [DELETE] /api/orders/69c3b85b63023653f7a952f0/items/69ac0a80cfca7c02f4d0823f — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:37:12 [error]: [DELETE] /api/orders/69c3b85b63023653f7a952f0/items/69ac0a80cfca7c02f4d0823f — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:48:28 [error]: [DELETE] /api/orders/69c3b85b63023653f7a952f0/items/69ac0a80cfca7c02f4d0823f — ReferenceError: product_id is not defined
+    at removeItemFromOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:455:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-25 12:49:19 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 12:49:31 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 12:49:31 [info]: Server running in development mode on port 5000
+2026-03-25 12:50:32 [error]: [PATCH] /api/orders/69c3bdf02502d0ef78f1b023/items/69ac0a71cfca7c02f4d0822f — MongoServerError: Caused by :: Write conflict during plan execution and yielding is disabled. :: Please retry your operation or multi-document transaction.
+    at Connection.sendCommand (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\cmap\connection.js:306:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Connection.command (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\cmap\connection.js:334:26)
+    at async Server.command (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sdam\server.js:194:29)
+    at async tryOperation (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\operations\execute_operation.js:213:32)
+    at async executeOperation (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\operations\execute_operation.js:78:16)
+    at async Collection.updateOne (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\collection.js:238:16)
+2026-03-25 19:56:41 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 19:57:50 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 19:57:50 [info]: Server running in development mode on port 5000
+2026-03-25 20:20:02 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 20:20:12 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 20:20:12 [info]: Server running in development mode on port 5000
+2026-03-25 20:27:25 [info]: SIGINT received. Shutting down gracefully...
+2026-03-25 20:27:39 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-25 20:27:39 [info]: Server running in development mode on port 5000
+2026-03-26 09:06:53 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 09:06:53 [info]: Server running in development mode on port 5000
+2026-03-26 18:45:24 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 18:45:24 [info]: Server running in development mode on port 5000
+2026-03-26 19:15:08 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:15:18 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:15:18 [info]: Server running in development mode on port 5000
+2026-03-26 19:18:23 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:18:28 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:18:28 [info]: Server running in development mode on port 5000
+2026-03-26 19:31:55 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:32:12 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:32:12 [info]: Server running in development mode on port 5000
+2026-03-26 19:36:15 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:36:21 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:36:21 [info]: Server running in development mode on port 5000
+2026-03-26 19:41:20 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:41:27 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:41:27 [info]: Server running in development mode on port 5000
+2026-03-26 19:45:22 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 19:47:44 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 19:47:44 [info]: Server running in development mode on port 5000
+2026-03-26 20:06:33 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 20:06:43 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 20:06:43 [info]: Server running in development mode on port 5000
+2026-03-26 20:10:51 [info]: SIGINT received. Shutting down gracefully...
+2026-03-26 20:10:58 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-26 20:10:58 [info]: Server running in development mode on port 5000
+2026-03-27 10:49:56 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 10:49:56 [info]: Server running in development mode on port 5000
+2026-03-27 11:17:09 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 11:17:18 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 11:17:18 [info]: Server running in development mode on port 5000
+2026-03-27 14:16:37 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 14:16:52 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 14:16:52 [info]: Server running in development mode on port 5000
+2026-03-27 16:32:16 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 16:36:57 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 16:36:57 [info]: Server running in development mode on port 5000
+2026-03-27 16:44:17 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 16:47:06 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 16:47:06 [info]: Server running in development mode on port 5000
+2026-03-27 17:04:08 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 17:08:29 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 17:08:29 [info]: Server running in development mode on port 5000
+2026-03-27 17:12:18 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 17:12:26 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 17:12:26 [info]: Server running in development mode on port 5000
+2026-03-27 17:12:44 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 17:27:41 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 17:27:41 [info]: Server running in development mode on port 5000
+2026-03-27 17:37:43 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 17:38:17 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 17:38:17 [info]: Server running in development mode on port 5000
+2026-03-27 17:42:26 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 17:43:17 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 17:43:17 [info]: Server running in development mode on port 5000
+2026-03-27 19:02:18 [error]: [GET] /api/products/ — TypeError: buildPaginationMeta is not a function
+    at getAllProducts (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\product.controller.js:90:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-27 19:43:43 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 19:44:00 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 19:44:00 [info]: Server running in development mode on port 5000
+2026-03-27 19:45:00 [error]: [GET] /api/products/ — TypeError: buildPaginationMeta is not a function
+    at getAllProducts (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\product.controller.js:90:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-27 19:45:04 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 19:45:13 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 19:45:13 [info]: Server running in development mode on port 5000
+2026-03-27 19:56:05 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 19:56:25 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 19:56:25 [info]: Server running in development mode on port 5000
+2026-03-27 19:56:54 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 19:57:00 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 19:57:00 [info]: Server running in development mode on port 5000
+2026-03-27 19:57:45 [info]: SIGINT received. Shutting down gracefully...
+2026-03-27 19:57:50 [info]: MongoDB connected: 127.0.0.1 / ecommerce
+2026-03-27 19:57:50 [info]: Server running in development mode on port 5000

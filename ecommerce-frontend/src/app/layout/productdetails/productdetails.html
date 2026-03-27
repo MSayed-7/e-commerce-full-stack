@@ -1,0 +1,324 @@
+<!-- <div class="product-page" *ngIf="myProduct">
+  <div class="luxury-container">
+    <div class="row g-0 align-items-center">
+      <div class="col-lg-6">
+        <div class="image-gallery-luxury shadow-sm">
+          <img [src]="myProduct.image_url" [alt]="myProduct.name" />
+        </div>
+      </div>
+
+      <div class="col-lg-6 ps-lg-5 mt-5 mt-lg-0">
+        <div class="product-details-luxury">
+          <span class="brand-category">Premium Collection</span>
+          <h1 class="product-title-luxury">{{ myProduct.name }}</h1>
+
+          <div class="luxury-price">
+            {{ myProduct.price | currency: 'EGP ' }}
+          </div>
+
+          <div class="mb-4">
+            @if (myProduct.stock_quantity === 0) {
+              <small class="text-danger fw-bold">
+                <i class="bi bi-circle-fill fs-6 me-2"></i>غير متوفر
+              </small>
+            } @else {
+              <small class="text-success fw-bold">
+                <i class="bi bi-circle-fill fs-6 me-2"></i>متوفر في المخزون
+              </small>
+            }
+          </div>
+
+          <p class="luxury-description mb-5">
+            {{ myProduct.description }}
+          </p>
+
+          <div class="d-grid gap-3">
+            <button
+              (click)="confirmPurchase()"
+              class="btn btn-luxury-buy"
+              [disabled]="myProduct.stock_quantity === 0"
+            >
+              {{ myProduct.stock_quantity === 0 ? 'Sold Out' : 'Add To Cart' }}
+            </button>
+
+            <button class="btn btn-wishlist">
+              <i class="bi bi-heart me-2"></i> Add to Wishlist
+            </button>
+          </div>
+
+          <div class="trust-icon-box row text-center">
+            <div class="col-4 border-end">
+              <i class="bi bi-box-seam d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem"
+                >Free Shipping</span
+              >
+            </div>
+            <div class="col-4 border-end">
+              <i class="bi bi-shield-check d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem">Authentic</span>
+            </div>
+            <div class="col-4">
+              <i class="bi bi-arrow-repeat d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem"
+                >Easy Return</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-section mt-5 pt-5 border-top">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="review-summary-card p-4 bg-light rounded shadow-sm mb-4">
+            <h3 class="mb-3">آراء العملاء</h3>
+            <div class="d-flex align-items-center mb-2">
+              <h2 class="me-3 mb-0">{{ averageRating || 0 }}</h2>
+              <div class="stars text-warning">
+                <i class="bi" [ngClass]="averageRating >= 1 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 2 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 3 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 4 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 5 ? 'bi-star-fill' : 'bi-star'"></i>
+              </div>
+            </div>
+            <p class="text-muted">بناءً على {{ totalReviews }} تقييم</p>
+
+            <hr />
+
+            <div class="add-review-form">
+              <h5>أضف رأيك</h5>
+              <div class="star-picker mb-3">
+                @for (s of [1, 2, 3, 4, 5]; track s) {
+                  <i
+                    class="bi cursor-pointer fs-4 me-1"
+                    [ngClass]="
+                      s <= newRating ? 'bi-star-fill text-warning' : 'bi-star text-secondary'
+                    "
+                    (click)="setRating(s)"
+                  ></i>
+                }
+              </div>
+              <textarea
+                class="form-control mb-3"
+                [(ngModel)]="newComment"
+                rows="3"
+                placeholder="اكتب تجربتك مع المنتج هنا..."
+              ></textarea>
+              <button
+                (click)="submitReview()"
+                class="btn btn-dark w-100"
+                [disabled]="isSubmitting || newComment.length < 10"
+              >
+                {{ isSubmitting ? 'جاري الإرسال...' : 'إرسال التقييم' }}
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="reviews-list ps-lg-4">
+            @for (rev of reviews; track rev._id) {
+              <div class="review-card p-3 mb-3 border-bottom">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <strong class="text-capitalize">{{ rev.user_id.name }}</strong>
+                  <span class="text-warning small">
+                    @for (i of [1, 2, 3, 4, 5]; track i) {
+                      <i class="bi" [ngClass]="i <= rev.rating ? 'bi-star-fill' : 'bi-star'"></i>
+                    }
+                  </span>
+                </div>
+                <p class="text-secondary mb-1">{{ rev.content }}</p>
+                <small class="text-muted" style="font-size: 0.75rem">{{
+                  rev.created_at | date: 'mediumDate'
+                }}</small>
+              </div>
+            } @empty {
+              <div class="text-center py-5 bg-light rounded">
+                <i class="bi bi-chat-left-text fs-1 text-muted"></i>
+                <p class="mt-3">لا توجد مراجعات لهذا المنتج بعد. كن أول من يشاركنا رأيه!</p>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div> -->
+<div class="product-page" *ngIf="myProduct">
+  <div class="luxury-container">
+    <div class="row g-0 align-items-center">
+      <div class="col-lg-6">
+        <div class="image-gallery-luxury shadow-sm">
+          <img [src]="myProduct.image_url" [alt]="myProduct.name" />
+        </div>
+      </div>
+
+      <div class="col-lg-6 ps-lg-5 mt-5 mt-lg-0">
+        <div class="product-details-luxury">
+          <span class="brand-category">Premium Collection</span>
+          <h1 class="product-title-luxury">{{ myProduct.name }}</h1>
+
+          <div class="luxury-price">
+            {{ myProduct.price | currency: 'EGP ' }}
+          </div>
+
+          <div class="mb-4">
+            @if (myProduct.stock_quantity === 0) {
+              <small class="text-danger fw-bold">
+                <i class="bi bi-circle-fill fs-6 me-2"></i>غير متوفر
+              </small>
+            } @else {
+              <small class="text-success fw-bold">
+                <i class="bi bi-circle-fill fs-6 me-2"></i>متوفر في المخزون
+              </small>
+            }
+          </div>
+
+          <p class="luxury-description mb-5">
+            {{ myProduct.description }}
+          </p>
+
+          <div class="d-grid gap-3">
+            <button
+              (click)="confirmPurchase()"
+              class="btn btn-luxury-buy"
+              [disabled]="myProduct.stock_quantity === 0"
+            >
+              {{ myProduct.stock_quantity === 0 ? 'Sold Out' : 'Add To Cart' }}
+            </button>
+
+            <!-- <button class="btn btn-wishlist">
+              <i class="bi bi-heart me-2"></i> Add to Wishlist
+            </button> -->
+          </div>
+
+          <div class="trust-icon-box row text-center">
+            <div class="col-4 border-end">
+              <i class="bi bi-box-seam d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem"
+                >Free Shipping</span
+              >
+            </div>
+            <div class="col-4 border-end">
+              <i class="bi bi-shield-check d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem">Authentic</span>
+            </div>
+            <div class="col-4">
+              <i class="bi bi-arrow-repeat d-block mb-2"></i>
+              <span class="small text-uppercase fw-bold" style="font-size: 0.6rem"
+                >Easy Return</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="reviews-section mt-5 pt-5 border-top">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="review-summary-card p-4 bg-light rounded shadow-sm mb-4">
+            <h3 class="mb-3">آراء العملاء</h3>
+            <div class="d-flex align-items-center mb-2">
+              <h2 class="me-3 mb-0">{{ averageRating || 0 }}</h2>
+              <div class="stars text-warning">
+                <i class="bi" [ngClass]="averageRating >= 1 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 2 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 3 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 4 ? 'bi-star-fill' : 'bi-star'"></i>
+                <i class="bi" [ngClass]="averageRating >= 5 ? 'bi-star-fill' : 'bi-star'"></i>
+              </div>
+            </div>
+            <p class="text-muted">بناءً على {{ totalReviews }} تقييم</p>
+
+            <hr />
+
+            <div class="add-review-form">
+              <h5>أضف رأيك</h5>
+              <div class="star-picker mb-3">
+                @for (s of [1, 2, 3, 4, 5]; track s) {
+                  <i
+                    class="bi cursor-pointer fs-4 me-1"
+                    [ngClass]="
+                      s <= newRating ? 'bi-star-fill text-warning' : 'bi-star text-secondary'
+                    "
+                    (click)="setRating(s)"
+                  ></i>
+                }
+              </div>
+              <textarea
+                class="form-control mb-3"
+                [(ngModel)]="newComment"
+                rows="3"
+                placeholder="اكتب تجربتك مع المنتج هنا..."
+              ></textarea>
+              <button
+                (click)="submitReview()"
+                class="btn btn-dark w-100"
+                [disabled]="isSubmitting || newComment.length < 10"
+              >
+                {{ isSubmitting ? 'جاري الإرسال...' : 'إرسال التقييم' }}
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="reviews-list ps-lg-4">
+            @for (rev of reviews; track rev._id) {
+              <div class="review-card p-3 mb-3 border-bottom shadow-sm-hover">
+                <div class="d-flex align-items-start mb-2">
+                  <img
+                    [src]="rev.user_id.image_url || 'assets/images/default-avatar.png'"
+                    class="rounded-circle me-3"
+                    style="width: 45px; height: 45px; object-fit: cover"
+                    alt="user avatar"
+                  />
+
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <strong class="text-capitalize d-block">{{ rev.user_id.name }}</strong>
+                        @if (rev.status === 'pending') {
+                          <span
+                            class="badge bg-warning-subtle text-warning border border-warning-subtle py-1 px-2"
+                            style="font-size: 0.65rem"
+                          >
+                            بانتظار المراجعة
+                          </span>
+                        }
+                      </div>
+
+                      <span class="text-warning small">
+                        @for (i of [1, 2, 3, 4, 5]; track i) {
+                          <i
+                            class="bi"
+                            [ngClass]="i <= rev.rating ? 'bi-star-fill' : 'bi-star'"
+                          ></i>
+                        }
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="text-secondary mb-1 mt-2" style="padding-left: 60px">{{ rev.content }}</p>
+                <div class="d-flex justify-content-end">
+                  <small class="text-muted" style="font-size: 0.75rem">
+                    {{ rev.created_at | date: 'mediumDate' }}
+                  </small>
+                </div>
+              </div>
+            } @empty {
+              <div class="text-center py-5 bg-light rounded shadow-sm">
+                <i class="bi bi-chat-left-text fs-1 text-muted"></i>
+                <p class="mt-3">لا توجد مراجعات لهذا المنتج بعد. كن أول من يشاركنا رأيه!</p>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    </div> -->
+  </div>
+</div>

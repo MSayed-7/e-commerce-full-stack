@@ -1,0 +1,59 @@
+.contact-section {
+  min-height: 90vh;
+}
+
+.text-gold {
+  color: #c5a059;
+}
+
+.tracking-widest {
+  letter-spacing: 0.2rem;
+}
+
+.icon-box {
+  font-size: 1.5rem;
+  color: #c5a059;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #444;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #c5a059;
+  border-color: #c5a059;
+}
+
+/* التنسيق الخاص بالحقول (Floating Labels) */
+.form-control {
+  border: none;
+  border-bottom: 2px solid #eee;
+  border-radius: 0;
+  padding-left: 0;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #c5a059;
+}
+
+.form-floating > label {
+  padding-left: 0;
+  color: #999;
+}
+
+/* لجعل التصميم متوافق مع الموبايل */
+@media (max-width: 992px) {
+  .contact-section {
+    min-height: auto;
+  }
+}

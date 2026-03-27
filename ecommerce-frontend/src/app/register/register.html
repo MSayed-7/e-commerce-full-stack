@@ -1,0 +1,38 @@
+<div class="auth-container">
+  <div class="register-card">
+    <span class="brand-logo">AROURA</span>
+    <h2 class="register-title">حساب جديد</h2>
+    <p class="register-subtitle">انضم إلينا واستمتع بأحدث صيحات الموضة.</p>
+
+    <form [formGroup]="registerForm" (ngSubmit)="onRegister()">
+      <div class="input-group-custom">
+        <label class="input-label">الاسم الكامل</label>
+        <input type="text" formControlName="name" class="form-input" placeholder="أدخل اسمك" />
+      </div>
+
+      <div class="input-group-custom">
+        <label class="input-label">البريد الإلكتروني</label>
+        <input
+          type="email"
+          formControlName="email"
+          class="form-input"
+          placeholder="email@example.com"
+        />
+      </div>
+
+      <div class="input-group-custom">
+        <label class="input-label">كلمة المرور</label>
+        <input
+          type="password"
+          formControlName="password"
+          class="form-input"
+          placeholder="••••••••"
+        />
+      </div>
+
+      <button type="submit" class="btn-submit" [disabled]="registerForm.invalid">إنشاء حساب</button>
+
+      <p class="login-redirect">لديك حساب بالفعل؟ <a routerLink="/login">سجل دخول</a></p>
+    </form>
+  </div>
+</div>

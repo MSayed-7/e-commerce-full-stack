@@ -1,0 +1,35 @@
+.star-btn {
+  cursor: pointer;
+  color: #ddd;
+  transition: 0.2s;
+}
+.star-btn.active {
+  color: #ffc107;
+}
+.star-btn:hover {
+  transform: scale(1.1);
+}
+
+.review-card {
+  transition: transform 0.3s ease;
+  border-radius: 15px;
+}
+.review-card:hover {
+  transform: translateY(-5px);
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: bold;
+  color: #555;
+}
+
+.text-warning {
+  color: #ffc107 !important;
+}

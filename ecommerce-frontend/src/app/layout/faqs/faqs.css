@@ -1,0 +1,37 @@
+.text-gold {
+  color: #c5a059;
+}
+
+.tracking-widest {
+  letter-spacing: 0.2rem;
+}
+
+.leading-relaxed {
+  line-height: 1.8;
+}
+
+/* تخصيص الـ Accordion ليناسب الستايل الفاخر */
+.custom-accordion .accordion-item {
+  border: 1px solid #eee !important;
+  overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+  background-color: white;
+  color: #333;
+  font-size: 1.1rem;
+  box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  background-color: #fafafa;
+  color: #c5a059;
+}
+
+.custom-accordion .accordion-button::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23333'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.custom-accordion .accordion-button:not(.collapsed)::after {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23c5a059'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}

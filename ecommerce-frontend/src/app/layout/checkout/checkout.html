@@ -1,0 +1,89 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-8">
+      <div class="card shadow-sm p-4">
+        <h5 class="mb-4">Shipping Address</h5>
+        <form #checkoutForm="ngForm">
+          <div class="row g-3">
+            <div class="col-12">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Street"
+                [(ngModel)]="address.street"
+                name="street"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="City"
+                [(ngModel)]="address.city"
+                name="city"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="ZIP"
+                [(ngModel)]="address.zip"
+                name="zip"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Country"
+                [(ngModel)]="address.country"
+                name="country"
+                required
+              />
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Phone"
+                [(ngModel)]="phone"
+                name="phone"
+                required
+              />
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm p-4 bg-light">
+        <h5 class="mb-3">Summary</h5>
+
+        @if (cart$ | async; as response) {
+          <div class="d-flex justify-content-between mb-2">
+            <span>Subtotal:</span>
+            <strong>{{ response.data.cart_total | currency: 'EGP' }}</strong>
+          </div>
+          <hr />
+          <div class="d-flex justify-content-between mb-4">
+            <span>Total:</span>
+            <span class="h5 text-primary">{{ response.data.cart_total | currency: 'EGP' }}</span>
+          </div>
+          <button class="btn btn-primary" (click)="confirmOrder()" [disabled]="loading">
+            Confirm Order
+          </button>
+        } @else {
+          <div class="text-center">
+            <div class="spinner-border spinner-border-sm text-primary"></div>
+            <p>Loading total...</p>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</div>

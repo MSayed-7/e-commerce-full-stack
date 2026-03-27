@@ -1,0 +1,75 @@
+<div class="container-fluid p-4">
+  <h2 class="mb-4 text-dark fw-bold">Dashboard Overview</h2>
+
+  <div *ngIf="loading" class="text-center my-5">
+    <div class="spinner-border text-primary" role="status"></div>
+    <p>Loading analytics...</p>
+  </div>
+
+  <div *ngIf="!loading && stats">
+    <div class="row g-4 mb-5">
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm bg-primary text-white p-3 h-100">
+          <p class="mb-1 opacity-75">Total Revenue</p>
+          <h3 class="fw-bold">${{ stats.sales.total_revenue }}</h3>
+          <small>Today: +${{ stats.sales.revenue_today }}</small>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm bg-success text-white p-3 h-100">
+          <p class="mb-1 opacity-75">Total Orders</p>
+          <h3 class="fw-bold">{{ stats.orders.total }}</h3>
+          <small>Pending: {{ stats.orders.pending }}</small>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm bg-warning text-dark p-3 h-100">
+          <p class="mb-1 opacity-75">Total Users</p>
+          <h3 class="fw-bold">{{ stats.users.total }}</h3>
+          <small>New this month: {{ stats.users.new_this_month }}</small>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card border-0 shadow-sm bg-danger text-white p-3 h-100">
+          <p class="mb-1 opacity-75">Low Stock Alert</p>
+          <h3 class="fw-bold">{{ stats.products.low_stock }}</h3>
+          <small>Action required immediately</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-12">
+        <div class="card border-0 shadow-sm p-4">
+          <h5 class="fw-bold mb-4">Top Selling Products</h5>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle">
+              <thead class="table-light">
+                <tr>
+                  <th>Product Name</th>
+                  <th>Quantity Sold</th>
+                  <th>Total Revenue</th>
+                  <th>Orders Count</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let prod of topProducts">
+                  <td class="fw-semibold">{{ prod.product_name }}</td>
+                  <td>{{ prod.total_quantity }}</td>
+                  <td class="text-success fw-bold">${{ prod.total_revenue }}</td>
+                  <td>{{ prod.order_count }}</td>
+                </tr>
+                <tr *ngIf="topProducts.length === 0">
+                  <td colspan="4" class="text-center">No sales data yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

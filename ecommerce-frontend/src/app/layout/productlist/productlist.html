@@ -1,0 +1,115 @@
+<div class="shop-container container-fluid px-lg-5">
+  <div class="filter-bar mb-5 mt-3">
+    <div class="row align-items-center">
+      <div class="col-md-3">
+        <h2 class="fw-black m-0" style="letter-spacing: -1px">COLLECTION</h2>
+      </div>
+      <div class="col-md-9">
+        <div class="d-flex gap-2 justify-content-md-end flex-wrap mt-3 mt-md-0">
+          <div class="search-box position-relative">
+            <input
+              type="text"
+              (input)="onSearch($event)"
+              class="form-control border-0 bg-light rounded-pill px-4"
+              placeholder="Search products..."
+            />
+          </div>
+          <select
+            class="form-select border-0 bg-light rounded-pill w-auto"
+            (change)="onCategoryChange($event)"
+          >
+            <option value="">Category</option>
+            @for (cat of categories; track cat._id) {
+              <option [value]="cat._id">{{ cat.name }}</option>
+            }
+          </select>
+
+          <select
+            class="form-select border-0 bg-light rounded-pill w-auto"
+            (change)="onSubcategoryChange($event)"
+            [disabled]="subcategories.length === 0"
+          >
+            <option value="" [selected]="subcategories.length === 0">Type</option>
+
+            @for (sub of subcategories; track sub._id) {
+              <option [value]="sub._id">{{ sub.name }}</option>
+            }
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    @for (product of products | async; track product._id) {
+      <div class="col-6 col-md-4 col-xl-3">
+        <div class="product-item">
+          <div class="img-wrapper shadow-sm">
+            <img
+              [src]="
+                product.image_url.startsWith('http')
+                  ? product.image_url
+                  : 'http://localhost:5000/' + product.image_url
+              "
+              [alt]="product.name"
+            />
+            <a [routerLink]="['/product', product.slug]" class="quick-add">VIEW DETAILS</a>
+          </div>
+
+          <div class="item-info">
+            <span class="item-category">Essential</span>
+            <a [routerLink]="['/product', product.slug]" class="item-name text-truncate">{{
+              product.name
+            }}</a>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="item-price">{{ product.price | currency: 'EGP' }}</span>
+
+              <div class="small">
+                @if (product.stock_quantity === 0) {
+                  <span class="text-danger"><span class="stock-dot bg-danger"></span>Out</span>
+                } @else {
+                  <span class="text-success"
+                    ><span class="stock-dot bg-success"></span>In Stock</span
+                  >
+                }
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+
+  <nav class="my-5 pt-5">
+    <div class="d-flex justify-content-center align-items-center gap-4">
+      <button
+        class="btn btn-link text-dark text-decoration-none p-0"
+        (click)="prevPage()"
+        [disabled]="currentPage === 1"
+      >
+        <i class="bi bi-arrow-left me-2"></i> PREV
+      </button>
+
+      <div class="pagination-numbers d-none d-md-flex gap-3">
+        @for (page of pages; track page) {
+          <span
+            (click)="goToPage(page)"
+            class="cursor-pointer fw-bold"
+            [style.opacity]="page === currentPage ? '1' : '0.3'"
+            style="cursor: pointer; transition: 0.3s"
+          >
+            {{ page | number: '2.0' }}
+          </span>
+        }
+      </div>
+
+      <button
+        class="btn btn-link text-dark text-decoration-none p-0"
+        (click)="nextPage()"
+        [disabled]="currentPage === totalPages"
+      >
+        NEXT <i class="bi bi-arrow-right ms-2"></i>
+      </button>
+    </div>
+  </nav>
+</div>

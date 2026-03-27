@@ -1,0 +1,24 @@
+.badge-pending {
+  background-color: #ffc107;
+  color: #000;
+} /* أصفر */
+.badge-prepared {
+  background-color: #17a2b8;
+  color: #fff;
+} /* أزرق فاتح */
+.badge-shipped {
+  background-color: #007bff;
+  color: #fff;
+} /* أزرق */
+.badge-delivered {
+  background-color: #28a745;
+  color: #fff;
+} /* أخضر */
+.badge-rejected {
+  background-color: #dc3545;
+  color: #fff;
+} /* أحمر */
+.badge-cancelled {
+  background-color: #6c757d;
+  color: #fff;
+} /* رمادي */

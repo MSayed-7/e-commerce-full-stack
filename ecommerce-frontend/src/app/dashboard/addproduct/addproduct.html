@@ -1,0 +1,111 @@
+<div class="container mt-5">
+  <div class="card shadow-lg border-0 p-4">
+    <div class="card-header bg-white border-0">
+      <h3 class="fw-bold text-primary">Add New Product</h3>
+      <p class="text-muted">Fill in the details to list a new product in your store.</p>
+    </div>
+
+    <form [formGroup]="productForm" (ngSubmit)="onSubmit()">
+      <div class="row g-3">
+        <div class="col-md-12">
+          <label class="form-label fw-semibold">Product Name</label>
+          <input
+            type="text"
+            formControlName="name"
+            class="form-control shadow-sm"
+            placeholder="e.g. Wireless Mouse"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Price ($)</label>
+          <input
+            type="number"
+            formControlName="price"
+            class="form-control shadow-sm"
+            placeholder="0.00"
+          />
+        </div>
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Stock Quantity</label>
+          <input
+            type="number"
+            formControlName="stock_quantity"
+            class="form-control shadow-sm"
+            placeholder="e.g. 50"
+          />
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Main Category</label>
+          <select
+            formControlName="category_id"
+            class="form-select shadow-sm"
+            (change)="onCategoryChange($event)"
+          >
+            <option value="" disabled selected>Choose Category...</option>
+            <option *ngFor="let cat of categories" [value]="cat._id">
+              {{ cat.name }}
+            </option>
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label fw-semibold">Sub Category</label>
+          <select
+            formControlName="subcategory_id"
+            class="form-select shadow-sm"
+            [disabled]="subCategories.length === 0"
+          >
+            <option value="" disabled selected>
+              {{ subCategories.length === 0 ? 'Select a category first' : 'Choose SubCategory...' }}
+            </option>
+            <option *ngFor="let sub of subCategories" [value]="sub._id">
+              {{ sub.name }}
+            </option>
+          </select>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label fw-semibold">Description</label>
+          <textarea
+            formControlName="description"
+            class="form-control shadow-sm"
+            rows="3"
+            placeholder="Tell customers about this product..."
+          ></textarea>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label fw-semibold">Product Image</label>
+          <input
+            type="file"
+            (change)="onFileSelected($event)"
+            class="form-control shadow-sm"
+            accept="image/*"
+          />
+
+          <div *ngIf="imagePreview" class="mt-3 text-center border rounded p-2 bg-light">
+            <p class="small text-muted mb-2">Image Preview</p>
+            <img
+              [src]="imagePreview"
+              alt="Product Preview"
+              style="max-height: 200px; object-fit: contain"
+              class="rounded shadow-sm"
+            />
+          </div>
+        </div>
+
+        <div class="col-md-12 mt-4">
+          <button
+            type="submit"
+            class="btn btn-primary btn-lg w-100 shadow"
+            [disabled]="productForm.invalid || !selectedFile"
+          >
+            <i class="bi bi-plus-circle me-2"></i> Publish Product
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,78 @@
+footer {
+  background-color: transparent; /* عشان ياخد لون الخلفية العام للموقع */
+}
+
+.text-primary {
+  color: #0d6efd !important; /* نفس لون اللوجو في الناف بار */
+}
+
+.nav-link {
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+i {
+  font-size: 1.1rem;
+  transition: transform 0.2s;
+  display: inline-block;
+}
+
+i:hover {
+  color: #0d6efd;
+  transform: translateY(-3px); /* حركة بسيطة للأيقونات */
+}
+/* الستايل الأساسي للروابط */
+.custom-nav-item {
+  color: #555 !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  padding: 8px 15px !important;
+}
+
+/* تأثير عند مرور الماوس (Hover) */
+.custom-nav-item:hover {
+  color: #0d6efd !important; /* لون البراند الأزرق */
+  transform: translateY(-2px);
+}
+
+/* حركة الخط اللي بيظهر تحت الكلمة */
+.custom-nav-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #0d6efd;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.custom-nav-item:hover::after {
+  width: 70%;
+}
+
+/* الستايل لما الصفحة تكون هي اللي مفتوحة حالياً (Active) */
+.active-link {
+  color: #0d6efd !important;
+  background-color: rgba(13, 110, 253, 0.08); /* خلفية خفيفة جداً */
+  border-radius: 8px;
+}
+
+.active-link::after {
+  width: 70% !important;
+}
+:host {
+  margin-top: auto; /* هذا السحر سيجعل الفوتر يهرب دائماً للأسفل */
+  width: 100%;
+}
+
+footer {
+  /* الستايل الحالي بتاعك */
+  padding: 20px 0;
+  background-color: #fff;
+}

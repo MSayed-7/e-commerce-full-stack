@@ -1,0 +1,62 @@
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.user-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.5rem;
+}
+
+.user-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.user-info .role {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.user-actions {
+  margin-top: 0.8rem;
+}
+
+.user-actions button {
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.user-actions button.active {
+  background-color: #28a745; /* أخضر */
+}
+
+.user-actions button.inactive {
+  background-color: #dc3545; /* أحمر */
+}
+
+.user-actions button:hover {
+  opacity: 0.85;
+}

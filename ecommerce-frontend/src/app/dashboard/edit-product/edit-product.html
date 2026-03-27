@@ -1,0 +1,74 @@
+<div class="container mt-4">
+  <div class="card shadow-sm border-0 p-4">
+    <h3 class="text-primary fw-bold mb-4">Edit Product</h3>
+
+    <form [formGroup]="editForm" (ngSubmit)="onSubmit()">
+      <div class="row g-3">
+        <div class="col-md-12">
+          <label class="form-label">Product Name</label>
+          <input type="text" formControlName="name" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Price</label>
+          <input type="number" formControlName="price" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Stock Quantity</label>
+          <input type="number" formControlName="stock_quantity" class="form-control" />
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Category</label>
+          <select
+            formControlName="category_id"
+            class="form-select"
+            (change)="onCategoryChange($event)"
+          >
+            <option value="" disabled>Select Category</option>
+            @for (cat of categories; track cat._id) {
+              <option [value]="cat._id">{{ cat.name }}</option>
+            }
+          </select>
+        </div>
+        <div class="col-md-12">
+          <label class="form-label">Sub Category</label>
+          <select formControlName="subcategory_id" class="form-select">
+            <option value="" disabled>Select Sub Category</option>
+            @for (sub of subCategories; track sub._id) {
+              <option [value]="sub._id">{{ sub.name }}</option>
+            }
+          </select>
+          <p>المعرف المختار حالياً: {{ editForm.get('subcategory_id')?.value }}</p>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Description</label>
+          <textarea formControlName="description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Update Image (Optional)</label>
+          <input
+            type="file"
+            (change)="onFileSelected($event)"
+            class="form-control"
+            accept="image/*"
+          />
+          @if (imagePreview) {
+            <div class="mt-3">
+              <img [src]="imagePreview" class="rounded shadow-sm" style="max-height: 150px" />
+            </div>
+          }
+        </div>
+
+        <div class="col-md-12 mt-4">
+          <button type="submit" class="btn btn-primary w-100 py-2" [disabled]="editForm.invalid">
+            Save Changes
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>

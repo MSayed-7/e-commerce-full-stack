@@ -1,0 +1,23 @@
+<div class="users-container">
+  <h1 class="page-title">Users List</h1>
+
+  <div class="users-grid">
+    <div class="user-card" *ngFor="let user of users; trackBy: trackById">
+      <div class="user-avatar">{{ user.name.charAt(0) }}</div>
+
+      <div class="user-info">
+        <h3>{{ user.name }}</h3>
+        <span class="role">{{ user.role }}</span>
+      </div>
+
+      <div class="user-actions">
+        <button
+          (click)="toggleUserStatus(user)"
+          [ngClass]="{ active: user.isActive, inactive: !user.isActive }"
+        >
+          {{ user.isActive ? 'Deactivate' : 'Activate' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

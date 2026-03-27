@@ -1,0 +1,90 @@
+<div class="container p-4">
+  <h2 class="mb-4">إعدادات الصفحة الرئيسية</h2>
+
+  <div class="card shadow-sm mb-4 border-0">
+    <div class="card-header bg-dark text-white">قسم البانر الرئيسي (Hero)</div>
+    <div class="card-body">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">العنوان الصغير (Top Title)</label>
+          <input type="text" class="form-control" [(ngModel)]="settings.hero.topTitle" />
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label">العنوان الرئيسي (Main Title)</label>
+          <input type="text" class="form-control" [(ngModel)]="settings.hero.mainTitle" />
+        </div>
+        <div class="col-12 mb-3">
+          <label class="form-label">الوصف</label>
+          <textarea class="form-control" [(ngModel)]="settings.hero.description"></textarea>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label class="form-label">صورة الخلفية</label>
+          <input type="file" class="form-control" (change)="onFileSelected($event, 'hero')" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card shadow-sm mb-4 border-0">
+    <div
+      class="card-header bg-primary text-white d-flex justify-content-between align-items-center"
+    >
+      <span>الأقسام المختارة في الصفحة الرئيسية</span>
+      <button class="btn btn-light btn-sm" (click)="addCategoryItem()">
+        <i class="bi bi-plus-lg"></i> إضافة قسم جديد
+      </button>
+    </div>
+    <div class="card-body">
+      <div class="row">
+        @for (item of settings.categoriesSection.items; track $index) {
+          <div class="col-md-6 mb-4">
+            <div class="p-3 border rounded position-relative bg-light">
+              <button
+                class="btn btn-danger btn-sm position-absolute top-0 end-0 m-2"
+                (click)="removeCategoryItem($index)"
+                title="حذف القسم"
+              >
+                <i class="bi bi-trash"></i>
+              </button>
+
+              <h6>القسم رقم {{ $index + 1 }}</h6>
+
+              <div class="mb-2">
+                <label class="small fw-bold">اسم القسم:</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  [(ngModel)]="item.name"
+                  placeholder="مثلاً: ملابس رجالي"
+                />
+              </div>
+
+              <div class="mb-2">
+                <label class="small fw-bold">الرابط (Link):</label>
+                <input type="text" class="form-control" [(ngModel)]="item.link" />
+              </div>
+
+              <div class="mb-2">
+                <label class="small fw-bold">تغيير الصورة:</label>
+                <input
+                  type="file"
+                  class="form-control"
+                  (change)="onFileSelected($event, 'cat', $index)"
+                />
+                @if (item.imageUrl) {
+                  <img
+                    [src]="'http://localhost:5000/' + item.imageUrl"
+                    class="mt-2 rounded"
+                    style="width: 80px; height: 50px; object-fit: cover"
+                  />
+                }
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <button class="btn btn-success btn-lg w-100" (click)="saveSettings()">حفظ التغييرات</button>
+</div>

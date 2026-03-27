@@ -1,0 +1,65 @@
+<div class="container my-5">
+  <div class="product-details-container shadow-sm p-4">
+    <div class="row g-5">
+      <div class="col-md-6">
+        <div class="main-image-wrapper p-3">
+          <img 
+            [src]="'http://localhost:5000/' + myProduct.image_url" 
+            class="img-fluid rounded-4 main-product-img" 
+            [alt]="myProduct.name" 
+          />
+        </div>
+      </div>
+
+      <div class="col-md-6 d-flex flex-column justify-content-center">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a routerLink="/productlist" class="text-decoration-none">المنتجات</a></li>
+            <li class="breadcrumb-item active" aria-current="page">{{ myProduct.name }}</li>
+          </ol>
+        </nav>
+
+        <h1 class="display-5 fw-bold mb-3 text-dark">{{ myProduct.name }}</h1>
+        
+        <div class="d-flex align-items-center mb-4">
+          <div class="price-box me-3">
+            <span class="price-value">{{ myProduct.price }}</span>
+            <span class="currency">EGP</span>
+          </div>
+          
+          <div class="stock-status-detail">
+            @if (myProduct.stock_quantity === 0) {
+              <span class="badge bg-danger p-2">نفاذ المخزون</span>
+            } @else if (myProduct.stock_quantity <= 5) {
+              <span class="badge bg-warning text-dark p-2">باقي {{ myProduct.stock_quantity }} قطع فقط!</span>
+            } @else {
+              <span class="badge bg-success p-2">متوفر في المخزن</span>
+            }
+          </div>
+        </div>
+
+        <p class="text-muted mb-5 fs-5 lead">
+          هذا المنتج يتميز بجودة عالية وتصميم عصري يناسب احتياجاتك اليومية. استمتع بتجربة فريدة مع خامات ممتازة وضمان الجودة.
+        </p>
+
+        <div class="actions-section mt-auto">
+          <div class="row g-3">
+            <div class="col-md-8">
+              <button 
+                class="btn btn-primary btn-lg w-100 py-3 buy-now-btn" 
+                [disabled]="myProduct.stock_quantity === 0">
+                <i class="bi bi-cart-plus me-2"></i>
+                أضف إلى السلة
+              </button>
+            </div>
+            <div class="col-md-4">
+              <button class="btn btn-outline-secondary btn-lg w-100 py-3">
+                <i class="bi bi-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

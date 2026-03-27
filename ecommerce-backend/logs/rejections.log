@@ -1,0 +1,12 @@
+2026-03-23 19:32:26 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:46:37 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-23 19:48:24 [error]: MongoTransactionError: Cannot call abortTransaction after calling commitTransaction
+    at ClientSession.abortTransaction (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\node_modules\mongodb\lib\sessions.js:376:19)
+    at placeOrder (C:\Users\20102\Desktop\clothing-store\clothing-store\ecommerce-backend\controllers\order.controller.js:126:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

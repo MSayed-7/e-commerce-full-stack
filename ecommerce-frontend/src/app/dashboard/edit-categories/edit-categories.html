@@ -1,0 +1,86 @@
+<div class="container-fluid p-4">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card shadow-sm h-100">
+        <div
+          class="card-header bg-primary text-white d-flex justify-content-between align-items-center"
+        >
+          <h5 class="mb-0">الفئات الرئيسية</h5>
+          <button class="btn btn-light btn-sm" (click)="openAddMainModal()">
+            <i class="bi bi-plus-circle"></i> إضافة فئة رئيسية
+          </button>
+        </div>
+        <div class="card-body">
+          <ul class="list-group list-group-flush">
+            @for (cat of categories; track cat._id) {
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                <span class="fw-bold">{{ cat.name }}</span>
+                <button class="btn btn-outline-danger btn-sm" (click)="deleteCategory(cat._id)">
+                  <i class="bi bi-trash"></i> حذف
+                </button>
+              </li>
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card shadow-sm h-100">
+        <div class="card-header bg-dark text-white">
+          <h5 class="mb-0">إدارة الفئات الفرعية</h5>
+        </div>
+        <div class="card-body">
+          <div class="mb-4">
+            <label class="form-label fw-bold">اختر الفئة الرئيسية أولاً:</label>
+            <select
+              class="form-select"
+              [(ngModel)]="selectedParentId"
+              (change)="onMainCategoryChange()"
+            >
+              <option value="">-- اختر فئة --</option>
+              @for (cat of categories; track cat._id) {
+                <option [value]="cat._id">{{ cat.name }}</option>
+              }
+            </select>
+          </div>
+
+          @if (selectedParentId) {
+            <div class="sub-management-area animate__animated animate__fadeIn">
+              <div class="input-group mb-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="اسم الفئة الفرعية الجديدة"
+                  [(ngModel)]="newSubName"
+                />
+                <button class="btn btn-success" (click)="addSubCategory()">إضافة</button>
+              </div>
+
+              <div class="list-group">
+                @for (sub of currentSubcategories; track sub._id) {
+                  <div
+                    class="list-group-item d-flex justify-content-between align-items-center bg-light"
+                  >
+                    {{ sub.name }}
+                    <button class="btn btn-sm text-danger" (click)="deleteSubCategory(sub._id)">
+                      <i class="bi bi-x-lg"></i>
+                    </button>
+                  </div>
+                }
+                @if (currentSubcategories.length === 0) {
+                  <p class="text-muted text-center py-3">لا توجد فئات فرعية مضافة بعد.</p>
+                }
+              </div>
+            </div>
+          } @else {
+            <div class="text-center text-muted p-5">
+              <i class="bi bi-arrow-up-circle d-block fs-1 mb-2"></i>
+              يرجى اختيار فئة رئيسية لعرض وإدارة فروعها
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

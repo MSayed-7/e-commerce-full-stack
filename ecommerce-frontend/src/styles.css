@@ -1,0 +1,27 @@
+/* 1. اجعل الـ html والـ body يشغلان كامل ارتفاع الشاشة */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+/* 2. حوّل الـ body إلى حاوية Flex */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 3. استهدف الكومبوننت الرئيسي للأنجلر (غالباً app-root) */
+app-root {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* اجعله يتمدد ليشغل كل المساحة المتاحة */
+  min-height: 100vh; /* تأكيد الارتفاع */
+}
+
+/* 4. استهدف الجزء الذي يحتوي على الروابط والمنتجات (المحتوى المتغير) */
+/* ملاحظة: تأكد من إضافة ستايل لـ <router-outlet> أو الحاوية التي تلي الهيدر */
+main,
+.main-content {
+  flex-grow: 1;
+}

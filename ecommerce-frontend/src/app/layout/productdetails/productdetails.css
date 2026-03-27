@@ -1,0 +1,211 @@
+/* الحاوية الرئيسية بنسبة 70% */
+.luxury-container {
+  max-width: 70%;
+  margin: 80px auto;
+  font-family: 'Inter', sans-serif; /* يفضل استخدام خط نظيف */
+}
+
+/* معرض الصور */
+.image-gallery-luxury {
+  background-color: #fcfcfc;
+  border-radius: 4px; /* زوايا حادة قليلاً تعطي فخامة أكثر */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.image-gallery-luxury img {
+  max-height: 600px;
+  object-fit: contain;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.image-gallery-luxury:hover img {
+  transform: scale(1.05);
+}
+
+/* تفاصيل المنتج */
+.brand-category {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  color: #888;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.product-title-luxury {
+  font-size: 3rem;
+  font-weight: 300; /* خط خفيف للفخامة */
+  color: #1a1a1a;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.luxury-price {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 30px;
+}
+
+.luxury-description {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #555;
+  border-left: 2px solid #eee; /* لمسة جمالية */
+  padding-left: 20px;
+}
+
+/* الأزرار */
+.btn-luxury-buy {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 0; /* زوايا حادة */
+  padding: 20px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn-luxury-buy:hover:not(:disabled) {
+  background: #333;
+  letter-spacing: 4px; /* تأثير حركي عند الـ Hover */
+}
+
+.btn-wishlist {
+  background: transparent;
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 0;
+  padding: 15px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+/* أيقونات الثقة */
+.trust-icon-box {
+  border-top: 1px solid #eee;
+  padding-top: 30px;
+  margin-top: 40px;
+}
+
+@media (max-width: 992px) {
+  .luxury-container {
+    max-width: 95%;
+  }
+  .product-title-luxury {
+    font-size: 2rem;
+  }
+}
+/* الحاوية الأساسية */
+.reviews-section {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+/* كارت ملخص التقييمات */
+.review-summary-card {
+  border: none !important;
+  background: linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow:
+    20px 20px 60px #d9d9d9,
+    -20px -20px 60px #ffffff !important;
+  position: sticky;
+  top: 20px;
+}
+
+.review-summary-card h2 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: -webkit-linear-gradient(#212529, #6c757d);
+  -webkit-text-fill-color: transparent;
+}
+
+/* النجوم */
+.stars .bi-star-fill,
+.star-picker .bi-star-fill {
+  color: #ffc107;
+  filter: drop-shadow(0 0 2px rgba(255, 193, 7, 0.4));
+}
+
+.cursor-pointer {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cursor-pointer:hover {
+  transform: scale(1.2);
+}
+
+/* الفورم */
+.form-control {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05);
+  border-color: #212529;
+}
+
+.btn-dark {
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-dark:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* قائمة التعليقات */
+.review-card {
+  border-bottom: 1px solid #f0f0f0 !important;
+  transition: background 0.3s ease;
+  border-radius: 15px;
+}
+
+.review-card:hover {
+  background-color: #fafafa;
+}
+
+.text-capitalize {
+  color: #212529;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.review-content {
+  line-height: 1.8;
+  color: #4a4a4a !important;
+}
+
+/* الأفاتار الوهمي (إضافة جمالية) */
+.user-info-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-circle {
+  width: 45px;
+  height: 45px;
+  background: #212529;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}

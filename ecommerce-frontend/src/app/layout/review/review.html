@@ -1,0 +1,63 @@
+<div class="site-reviews" dir="rtl">
+  <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">ماذا يقول عملاؤنا عنا؟</h2>
+
+    <div class="card border-0 shadow-sm mx-auto mb-5" style="max-width: 600px">
+      <div class="card-body p-4 text-center">
+        <h5 class="mb-3">شاركنا تجربتك مع الموقع</h5>
+        <div class="mb-3">
+          <span
+            *ngFor="let star of [1, 2, 3, 4, 5]"
+            (click)="setRating(star)"
+            class="fs-1 mx-1 star-btn"
+            [class.active]="star <= newRating"
+            >★</span
+          >
+        </div>
+        <textarea
+          class="form-control mb-3"
+          [(ngModel)]="newComment"
+          rows="3"
+          placeholder="رأيك يهمنا... (10 حروف على الأقل)"
+        ></textarea>
+        <button
+          class="btn btn-primary px-5 py-2"
+          [disabled]="isSubmitting || newComment.length < 10"
+          (click)="onSubmit()"
+        >
+          <span *ngIf="!isSubmitting">نشر رأيي</span>
+          <span *ngIf="isSubmitting" class="spinner-border spinner-border-sm"></span>
+        </button>
+      </div>
+    </div>
+
+    <hr class="my-5" />
+
+    <div class="row g-4" *ngIf="!isLoading">
+      <div class="col-md-4" *ngFor="let rev of reviews">
+        <div class="card h-100 border-0 shadow-sm review-card">
+          <div class="card-body">
+            <div class="text-warning mb-2">
+              <span *ngFor="let s of [1, 2, 3, 4, 5]">{{ s <= rev.rating ? '★' : '☆' }}</span>
+            </div>
+            <p class="card-text text-secondary">"{{ rev.content }}"</p>
+            <div class="d-flex align-items-center mt-3">
+              <div class="avatar me-3">{{ rev.user_id.name.charAt(0) }}</div>
+              <div>
+                <h6 class="mb-0 small fw-bold">{{ rev.user_id.name }}</h6>
+                <small class="text-muted" style="font-size: 0.7rem">{{
+                  rev.created_at | date: 'dd/MM/yyyy'
+                }}</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="isLoading" class="text-center">جاري تحميل آراء العملاء...</div>
+    <div *ngIf="!isLoading && reviews.length === 0" class="text-center text-muted py-5">
+      لا توجد آراء منشورة بعد. كن أول من يكتب رأيه!
+    </div>
+  </div>
+</div>
